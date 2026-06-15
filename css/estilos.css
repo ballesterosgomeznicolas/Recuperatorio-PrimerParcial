@@ -74,6 +74,7 @@ blockquote {
 .video {
   margin-top: 2rem;
   text-align: center;
+  frameborder: 0;
 }
 
 /* Footer */
