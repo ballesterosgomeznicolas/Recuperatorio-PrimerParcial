@@ -1,0 +1,114 @@
+/* Estilos generales */
+body {
+  font-family: 'Glegoo', serif;
+  background-image: url("../img/fondo.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  color: #000;
+}
+
+/* Propiedades del main */
+main {
+  max-width: 80%;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.9); /* Aplico un poco de transparencia para que sea legible */
+}
+
+/* Encabezado */
+header {
+  background-color: #571d1d;
+  color: white;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+/* Menú horizontal */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  gap: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #a8dadc;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f1faee;
+}
+
+/* Títulos y subtítulos */
+h1 {
+  color: #ffffff;
+  margin-top: 1.5em;
+}
+
+h2, h3 {
+  color: #408f86;
+  margin-top: 1.5em;
+}
+
+/* Cita */
+blockquote {
+  font-style: italic;
+  margin: 2rem;
+  padding: 1rem;
+  background-color: #e0f7fa;
+}
+
+/* Imágenes */
+.galeria img {
+  width: 55%;
+  margin: 1rem 2%;
+  text-align: center;
+}
+
+/* Video */
+.video {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background-color: #571d1d;
+  color: white;
+  padding: 1rem;
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+}
+
+footer a {
+  color: #fcbf49;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Unidades */
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+p, blockquote {
+  font-size: 1rem;
+  text-align: justify;
+}
